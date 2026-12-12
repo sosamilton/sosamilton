@@ -1,81 +1,85 @@
+<div align="center">
+
 # Milton Sosa
 
 **Informático argentino · Desarrollo de software · Arquitectura de sistemas · Tecnología pública**
 
+[ecosistema.mdsoluciones.ar](https://ecosistema.mdsoluciones.ar/) · [AI Lounge](https://ai.lounge.ai/@sosamilton) · La Plata, Argentina
+
+</div>
+
+<br>
+
 Trabajo en la intersección entre tecnología, Estado y sociedad. Desarrollo software, diseño sistemas y participo en proyectos que buscan resolver problemas concretos y ampliar las capacidades de las personas y las organizaciones.
 
-Me interesa especialmente cómo construimos tecnología, quién tiene el control sobre ella y a quién beneficia.
-
-## Mi forma de entender la tecnología
-
-Creo que la tecnología tiene que estar al servicio de las personas y del bien colectivo. No debería reemplazar el trabajo humano ni generar nuevas dependencias, sino ayudarnos a hacer mejor lo que hacemos, organizarnos y recuperar tiempo para las cosas que importan.
-
-Por eso me interesan especialmente:
-
-- **Software libre:** poder estudiar, modificar, compartir y sostener las herramientas que usamos.
-- **Soberanía tecnológica:** tener autonomía sobre nuestros sistemas, datos e infraestructura.
-- **Tecnología pública:** fortalecer las capacidades del Estado y de las organizaciones de la sociedad.
-- **Privacidad y autonomía digital:** proteger los datos y evitar dependencias innecesarias.
-- **Sistemas resilientes:** construir soluciones que sigan siendo útiles incluso sin conexión o sin depender de un proveedor determinado.
-- **Interoperabilidad:** favorecer estándares abiertos y sistemas que puedan trabajar juntos.
-
-No creo que la innovación consista solamente en hacer las cosas más rápido. También importa qué capacidades construimos, qué dependencias evitamos y qué sociedad ayudamos a desarrollar.
-
-## En qué trabajo
-
-Mi recorrido combina desarrollo de software, arquitectura de sistemas, gestión tecnológica, administración pública y docencia universitaria.
-
-Actualmente me interesan especialmente:
-
-- Desarrollo de herramientas para instituciones públicas y organizaciones sociales.
-- Aplicaciones offline-first y sistemas con autonomía sobre los datos.
-- Arquitecturas abiertas, federadas e interoperables.
-- Infraestructura autogestionada y soluciones self-hosted.
-- Automatización e integración de sistemas.
-- Procesamiento y gestión de datos.
+Me interesa cómo construimos tecnología, quién tiene el control sobre ella y a quién beneficia. Y una pregunta que atraviesa casi todo lo que diseño: **¿qué pasa cuando se cae internet, desaparece un proveedor o una plataforma cambia sus condiciones?**
 
 ## Proyectos
 
-### [LOF — Lazos que Organizan el Futuro](https://github.com/sosamilton/lof-pba)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Software libre para la gestión de cooperadoras escolares de la Provincia de Buenos Aires.
+<a href="https://github.com/sosamilton/lof-pba"><img src="assets/lof.png" alt="LOF — Lazos que Organizan el Futuro"></a>
 
-Una herramienta pensada desde las necesidades de las comunidades educativas, con funcionamiento offline, autonomía sobre los datos y posibilidades de trabajo descentralizado.
+### [LOF](https://github.com/sosamilton/lof-pba)
 
-**Svelte · PWA · PouchDB · Tauri · AGPL-3.0**
+Gestión para cooperadoras escolares de la Provincia de Buenos Aires: socios, tesorería, autoridades y asambleas. Funciona sin conexión y los datos quedan en manos de cada cooperadora.
+
+`Svelte 5` `PouchDB` `Tauri` `AGPL-3.0`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sosamilton/dni-print"><img src="assets/dni.png" alt="DNI Print"></a>
 
 ### [DNI Print](https://github.com/sosamilton/dni-print)
 
-Herramienta para normalizar e imprimir documentos a tamaño real. Funciona como aplicación web progresiva, directamente en el dispositivo y sin necesitar un servidor.
+Imprime un DNI o una licencia a tamaño real a partir de fotos del celular. Todo se procesa en el dispositivo: sin servidor, sin cuentas, las fotos nunca salen del navegador.
 
-**React · TypeScript · PWA**
+`React` `TypeScript` `PWA` `AGPL-3.0`
 
-### Ecosistema Federado
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-Una iniciativa para explorar y construir un ecosistema de tecnologías abiertas, soberanas e interoperables.
+<a href="https://ecosistema.mdsoluciones.ar/"><img src="assets/eco.png" alt="Ecosistema Federado" width="50%" align="right"></a>
 
-La propuesta es que instituciones, organizaciones y comunidades puedan desarrollar capacidades tecnológicas propias, con autonomía sobre sus aplicaciones, datos e infraestructura.
+### [Ecosistema Federado](https://ecosistema.mdsoluciones.ar/)
 
-Sitio: [ecosistema.mdsoluciones.ar](https://ecosistema.mdsoluciones.ar/)
+Una iniciativa en diseño: un ecosistema de nodos autónomos para que escuelas, municipios y organizaciones trabajen, guarden y compartan su información con o sin red, con autonomía sobre sus aplicaciones, datos e infraestructura.
 
-## Tecnologías
+`Federación` `Offline-first` `Estándares abiertos`
 
-Trabajo principalmente con:
+<br clear="right">
 
-**Desarrollo:** Python, JavaScript, TypeScript, Node.js, Svelte.
+</td>
+</tr>
+</table>
 
-**Datos:** PostgreSQL, SQLite, DuckDB, Grist.
+## Cómo entiendo la tecnología
 
-**Infraestructura:** Linux, Docker, Keycloak, MinIO, Kafka.
+La tecnología tiene que estar al servicio de las personas y del bien colectivo. No debería reemplazar el trabajo humano ni generar nuevas dependencias, sino ayudarnos a organizarnos, hacer mejor lo que hacemos y recuperar tiempo para lo que importa.
 
-**Automatización e integración:** n8n, Windmill, APIs y estándares abiertos.
+**Software libre** para poder estudiar, modificar y sostener lo que usamos. **Soberanía tecnológica** sobre sistemas, datos e infraestructura. **Tecnología pública** que fortalezca al Estado y a las organizaciones. **Privacidad** por diseño. **Sistemas resilientes** que sigan siendo útiles sin conexión. **Interoperabilidad** basada en estándares abiertos.
 
-La selección responde a herramientas con las que trabajo y construyo soluciones, no a una lista de tecnologías que pretendo dominar.
+## Herramientas
 
-## Colaboraciones
+| | |
+|---|---|
+| **Desarrollo** | Python · JavaScript · TypeScript · Node.js · Svelte |
+| **Datos** | PostgreSQL · SQLite · DuckDB · Grist |
+| **Infraestructura** | Linux · Docker · Keycloak · MinIO · Kafka |
+| **Automatización** | n8n · Windmill · APIs y estándares abiertos |
 
-Me interesa colaborar en proyectos de software libre, tecnología pública, innovación social y construcción de infraestructura digital soberana.
+## Colaborar
 
-Estoy abierto a intercambiar ideas, compartir experiencias y construir con otras personas que entiendan la tecnología como una herramienta para mejorar nuestra vida en común.
+Me interesa sumarme a proyectos de software libre, tecnología pública e infraestructura digital soberana. Si algo de lo que publico te sirve, si encontrás un error o tenés una idea, abrí un issue o escribime.
 
-> Creo que necesitamos tecnología que nos dé más autonomía, no más dependencia; más capacidades, no menos humanidad.
+<div align="center">
+<br>
+
+*Más autonomía, no más dependencia. Más capacidades, no menos humanidad.*
+
+</div>
