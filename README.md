@@ -1,76 +1,81 @@
 # Milton Sosa
 
-Argentine software developer and systems architect.  
-Public sector technology, open source, digital sovereignty, human-centered technology.
+**Informático argentino · Desarrollo de software · Arquitectura de sistemas · Tecnología pública**
 
----
+Trabajo en la intersección entre tecnología, Estado y sociedad. Desarrollo software, diseño sistemas y participo en proyectos que buscan resolver problemas concretos y ampliar las capacidades de las personas y las organizaciones.
 
-## Enfoque
+Me interesa especialmente cómo construimos tecnología, quién tiene el control sobre ella y a quién beneficia.
 
-Construyo sistemas que amplían capacidades humanas, no las reemplazan.  
-Me interesan las soluciones que siguen funcionando cuando se cae internet, desaparece un proveedor o cambian las condiciones de una plataforma.
+## Mi forma de entender la tecnología
 
-- **Software libre y código abierto** (AGPL, MIT)
-- **Soberanía tecnológica y autonomía digital**
-- **Privacidad by design y protección de datos**
-- **Infraestructura autogestionada (self-hosted)**
-- **Estándares abiertos e interoperabilidad**
-- **Sistemas resilientes y sostenibles**
-- **Tecnología al servicio de las personas y el bien colectivo**
+Creo que la tecnología tiene que estar al servicio de las personas y del bien colectivo. No debería reemplazar el trabajo humano ni generar nuevas dependencias, sino ayudarnos a hacer mejor lo que hacemos, organizarnos y recuperar tiempo para las cosas que importan.
 
----
+Por eso me interesan especialmente:
 
-## Áreas de trabajo
+- **Software libre:** poder estudiar, modificar, compartir y sostener las herramientas que usamos.
+- **Soberanía tecnológica:** tener autonomía sobre nuestros sistemas, datos e infraestructura.
+- **Tecnología pública:** fortalecer las capacidades del Estado y de las organizaciones de la sociedad.
+- **Privacidad y autonomía digital:** proteger los datos y evitar dependencias innecesarias.
+- **Sistemas resilientes:** construir soluciones que sigan siendo útiles incluso sin conexión o sin depender de un proveedor determinado.
+- **Interoperabilidad:** favorecer estándares abiertos y sistemas que puedan trabajar juntos.
 
-- **Sector público / tecnología cívica** — sistemas de gestión, automatización, integración de datos, plataformas omnicanal
-- **Software libre para comunidades** — herramientas offline-first, soberanía de datos, organización territorial
-- **Arquitectura de sistemas** — diseño resiliente, federación, sincronización offline-first, event-driven
-- **Procesamiento de datos a escala** — pipelines, mensajería, almacenamiento objeto, analítica
-- **Docencia y transferencia** — universidad, equipos técnicos, documentación viva
+No creo que la innovación consista solamente en hacer las cosas más rápido. También importa qué capacidades construimos, qué dependencias evitamos y qué sociedad ayudamos a desarrollar.
 
----
+## En qué trabajo
 
-## Tecnologías que uso realmente
+Mi recorrido combina desarrollo de software, arquitectura de sistemas, gestión tecnológica, administración pública y docencia universitaria.
 
-`Python` `JavaScript/TypeScript` `Svelte 5` `Node.js` `Docker` `PostgreSQL` `SQLite` `DuckDB` `Grist` `Keycloak` `Kafka` `MinIO` `n8n` `Windmill` `Superset` `Linux` `Git` `Ollama`
+Actualmente me interesan especialmente:
 
-> Diferencio: **uso real en producción** · **experimentación activa** · **conocimiento previo**
+- Desarrollo de herramientas para instituciones públicas y organizaciones sociales.
+- Aplicaciones offline-first y sistemas con autonomía sobre los datos.
+- Arquitecturas abiertas, federadas e interoperables.
+- Infraestructura autogestionada y soluciones self-hosted.
+- Automatización e integración de sistemas.
+- Procesamiento y gestión de datos.
 
----
+## Proyectos
 
-## Proyectos destacados
+### [LOF — Lazos que Organizan el Futuro](https://github.com/sosamilton/lof-pba)
 
-| Proyecto | Qué resuelve | Stack | Estado |
-|----------|--------------|-------|--------|
-| **[lof-pba](https://github.com/sosamilton/lof-pba)** | Gestión cooperadoras escolares PBA — offline-first, soberanía de datos, AGPL | Svelte 5, PouchDB, Tauri | ✅ Activo, en uso |
-| **[dni-print](https://github.com/sosamilton/dni-print)** | Imprimir DNI/licencia a tamaño real — PWA, privacidad total, sin servidor | React, TS, Vite, PWA, jsPDF | ✅ Activo, completo |
-| **[ecosistema-federado-landing](https://github.com/sosamilton/ecosistema-federado-landing)** | Portal del ecosistema tecnológico soberano, federado, interoperable | SvelteKit, Tailwind | 🚧 En desarrollo (GitLab privado) |
-| **[poc-formulario-asistido](https://github.com/sosamilton/poc-formulario-asistido)** | Formularios dinámicos para ARBA/IIBB — Windmill + Next.js + SurveyJS | Windmill, Next.js, SurveyJS | 🧪 PoC documentado |
+Software libre para la gestión de cooperadoras escolares de la Provincia de Buenos Aires.
 
----
+Una herramienta pensada desde las necesidades de las comunidades educativas, con funcionamiento offline, autonomía sobre los datos y posibilidades de trabajo descentralizado.
 
-## Ecosistema Federado
+**Svelte · PWA · PouchDB · Tauri · AGPL-3.0**
 
-> Una propuesta de ecosistema tecnológico abierto, soberano, interoperable y resiliente.  
-> Facilita que instituciones, organizaciones y comunidades desarrollen capacidades propias con autonomía sobre aplicaciones, datos e infraestructura.
+### [DNI Print](https://github.com/sosamilton/dni-print)
 
-- **Sitio:** https://ecosistema.mdsoluciones.ar/
-- **Desarrollo:** GitLab privado (`gitlab.com/ecosistema-federado/`)
-- **Componentes:** Federador (Node.js/Fastify/mTLS), Admin UI (Svelte 5), LOF (PWA), UI Kit compartido
-- **Metodología:** Wiki + BMAD (specs → implementación → review)
+Herramienta para normalizar e imprimir documentos a tamaño real. Funciona como aplicación web progresiva, directamente en el dispositivo y sin necesitar un servidor.
 
----
+**React · TypeScript · PWA**
 
-## Contacto / Colaboración
+### Ecosistema Federado
 
-- **LinkedIn:** [agregar-tu-linkedin]
-- **AI Lounge:** https://ai.lounge.ai/@sosamilton
-- **Ecosistema:** https://ecosistema.mdsoluciones.ar/
-- **Email:** milton.sosa.22@gmail.com
+Una iniciativa para explorar y construir un ecosistema de tecnologías abiertas, soberanas e interoperables.
 
-> Abierto a colaborar en proyectos de software libre, tecnología cívica, soberanía digital y sistemas resilientes.  
-> Si usás algo de lo que publico y te sirve, me gusta saberlo. Si encontrás un bug o tenés una idea, abrí un issue.
+La propuesta es que instituciones, organizaciones y comunidades puedan desarrollar capacidades tecnológicas propias, con autonomía sobre sus aplicaciones, datos e infraestructura.
 
----
+Sitio: [ecosistema.mdsoluciones.ar](https://ecosistema.mdsoluciones.ar/)
 
-*Perfil mantenido manualmente — sin contadores, badges automáticos ni métricas vacías.*
+## Tecnologías
+
+Trabajo principalmente con:
+
+**Desarrollo:** Python, JavaScript, TypeScript, Node.js, Svelte.
+
+**Datos:** PostgreSQL, SQLite, DuckDB, Grist.
+
+**Infraestructura:** Linux, Docker, Keycloak, MinIO, Kafka.
+
+**Automatización e integración:** n8n, Windmill, APIs y estándares abiertos.
+
+La selección responde a herramientas con las que trabajo y construyo soluciones, no a una lista de tecnologías que pretendo dominar.
+
+## Colaboraciones
+
+Me interesa colaborar en proyectos de software libre, tecnología pública, innovación social y construcción de infraestructura digital soberana.
+
+Estoy abierto a intercambiar ideas, compartir experiencias y construir con otras personas que entiendan la tecnología como una herramienta para mejorar nuestra vida en común.
+
+> Creo que necesitamos tecnología que nos dé más autonomía, no más dependencia; más capacidades, no menos humanidad.
